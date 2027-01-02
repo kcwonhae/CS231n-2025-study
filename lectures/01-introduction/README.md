@@ -20,6 +20,14 @@ Hubel과 Wiesel은 고양이의 시각 피질을 연구하면서 특정 뉴런�
 
 이러한 생물학적 시각 시스템은 이후 CNN의 구조에 영감을 주었다. CNN에서도 초기 계층에서는 선이나 색상과 같은 단순한 특징을 추출하고, 깊은 계층에서는 이를 조합하여 복잡한 패턴을 인식한다.
 
+<p align="center">
+  <img src="./images/visual-cortex.webp" width="400" alt="Visual Cortex and CNN Hierarchy">
+</p>
+
+<p align="center">
+  <em>Figure 1. 생물학적 시각 시스템과 CNN의 계층적 특징 추출 구조</em>
+</p>
+
 ## 2. Challenges in Computer Vision
 
 카메라는 3차원 공간을 2차원 이미지에 투영한다. 이 과정에서 깊이 정보가 손실되기 때문에 서로 다른 3차원 장면이 동일한 이미지로 나타날 수 있다.
@@ -50,6 +58,14 @@ David Marr는 시각 정보처리 과정을 다음과 같이 설명했다.
 
 1980년에 발표된 Neocognitron과 2012년의 AlexNet은 국소적인 특징을 추출하고 여러 계층을 거쳐 복잡한 패턴을 인식한다는 공통점이 있다.
 
+<p align="center">
+  <img src="./images/neocognitron-alexnet.webp" width="650" alt="Neocognitron and AlexNet Architecture Comparison">
+</p>
+
+<p align="center">
+  <em>Figure 2. Neocognitron (1980)과 AlexNet (2012)의 구조 비교</em>
+</p>
+
 그렇다면 왜 2012년에 이르러서야 딥러닝이 본격적으로 주목받게 되었을까?
 
 | 요소 | 변화 |
@@ -70,6 +86,8 @@ David Marr는 시각 정보처리 과정을 다음과 같이 설명했다.
 | Instance Segmentation | 개별 객체 단위 영역 구분 | Instance Mask |
 
 Semantic Segmentation과 Instance Segmentation의 차이는 동일한 클래스에 속하는 객체를 개별적으로 구분하는지에 있다.
+
+예를 들어 이미지에 세 명의 사람이 존재한다면 Semantic Segmentation에서는 세 사람에 해당하는 픽셀이 모두 동일한 클래스로 분류되지만, Instance Segmentation에서는 각각의 사람에게 서로 다른 마스크가 할당된다.
 
 ---
 
