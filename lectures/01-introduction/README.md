@@ -3,7 +3,7 @@
 Stanford CS231n · Spring 2025  
 김채원 | 인공지능공학부 | 2026.12.29
 
-[Course Website](https://cs231n.stanford.edu/2025/) · [Lecture Schedule](https://cs231n.stanford.edu/2025/schedule.html)
+[Course Website](https://cs231n.stanford.edu/2025/) · [Lecture Schedule](https://cs231n.stanford.edu/2025/schedule.html) · [Full Lecture Notes (PDF)](./lecture01.pdf)
 
 ---
 
